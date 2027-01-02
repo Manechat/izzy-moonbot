@@ -235,6 +235,7 @@ public class TestAttachment : IAttachment
     string IAttachment.Title => throw new NotImplementedException();
     DateTimeOffset? IAttachment.ClipCreatedAt => throw new NotImplementedException();
     DateTimeOffset ISnowflakeEntity.CreatedAt => throw new NotImplementedException();
+    public byte[] WaveformBytes => throw new NotImplementedException();
 }
 
 public class StubChannel
